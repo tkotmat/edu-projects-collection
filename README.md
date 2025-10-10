@@ -35,7 +35,7 @@ edu-projects-collection/
 
 #### Проект 1: [Название проекта]
 - **Описание**: Краткое описание проекта и его цели
-- **Технологии**: Python, Flask, SQLite
+- **Технологии**: Flutter, Dart
 - **Основные функции**:
   - Функция 1
   - Функция 2
@@ -43,14 +43,14 @@ edu-projects-collection/
 - **Как запустить**:
   ```bash
   cd subject-1/project-1
-  pip install -r requirements.txt
-  python main.py
+  flutter pub get
+  flutter run
   ```
 - **Демо**: [ссылка на демо, если есть]
 
 #### Проект 2: [Название проекта]
 - **Описание**: Краткое описание проекта
-- **Технологии**: JavaScript, React, Node.js
+- **Технологии**: React Native, JavaScript/TypeScript
 - **Основные функции**:
   - Функция 1
   - Функция 2
@@ -58,7 +58,8 @@ edu-projects-collection/
   ```bash
   cd subject-1/project-2
   npm install
-  npm start
+  npx react-native run-android
+  # или для iOS: npx react-native run-ios
   ```
 
 ---
@@ -67,14 +68,15 @@ edu-projects-collection/
 
 #### Проект 1: [Название проекта]
 - **Описание**: Описание проекта
-- **Технологии**: Java, Spring Boot
+- **Технологии**: Unity, C#
 - **Основные функции**:
   - Функция 1
   - Функция 2
 - **Как запустить**:
   ```bash
+  # Откройте проект в Unity Editor
   cd subject-2/project-1
-  ./mvnw spring-boot:run
+  # Следуйте инструкциям в README проекта
   ```
 
 ---
@@ -83,10 +85,10 @@ edu-projects-collection/
 
 Проекты в этом репозитории используют следующие технологии:
 
-- **Языки программирования**: Python, JavaScript, Java, C++
-- **Фреймворки**: React, Flask, Django, Spring Boot
-- **Базы данных**: PostgreSQL, MySQL, SQLite, MongoDB
-- **Инструменты**: Git, Docker, npm, pip
+- **Мобильная разработка**: Flutter, React Native, Dart
+- **Языки программирования**: JavaScript, C#, Dart
+- **Фреймворки и библиотеки**: React Native, Flutter SDK, Unity
+- **Инструменты**: Git, Android Studio, Visual Studio, VS Code
 
 ## 📥 Установка и использование
 
@@ -94,14 +96,14 @@ edu-projects-collection/
 
 Убедитесь, что у вас установлены:
 - Git
-- Python 3.8+ (для Python проектов)
-- Node.js 14+ (для JavaScript проектов)
-- Java 11+ (для Java проектов)
+- **Для Flutter проектов**: Flutter SDK 3.0+, Android Studio
+- **Для React Native проектов**: Node.js 14+, React Native CLI, Android Studio
+- **Для Unity проектов**: Unity Editor (Unity 6.2), Visual Studio
 
 ### Клонирование репозитория
 
 ```bash
-git clone https://github.com/ваш-username/edu-projects-collection.git
+git clone https://github.com/tkotmat/edu-projects-collection.git
 cd edu-projects-collection
 ```
 
@@ -109,11 +111,25 @@ cd edu-projects-collection
 
 Перейдите в папку нужного проекта и следуйте инструкциям в соответствующем README или в разделе [Проекты](#проекты).
 
+#### Для Flutter проектов:
+```bash
+flutter doctor  # Проверка установки Flutter
+flutter pub get  # Установка зависимостей
+flutter run  # Запуск приложения
+```
+
+#### Для React Native проектов:
+```bash
+npm install  # Установка зависимостей
+npx react-native run-android  # Для Android
+npx react-native run-ios  # Для iOS (только на macOS)
+```
+
 ## 📝 Примечания
 
-- Каждый проект содержит собственный README с детальными инструкциями
+- Каждый проект был сделан из практических работ на определенные темы и собран в одном месте
+- К каждой практической работе есть свой отчет (отчеты выполнены на украинском языке в соответствии с региональными требованиями)
 - Некоторые проекты могут требовать дополнительной настройки окружения
-- Для проектов с базами данных может потребоваться настройка подключения
 
 ## 🎓 Цели обучения
 
@@ -125,14 +141,11 @@ cd edu-projects-collection
 
 ## 📧 Контакты
 
-- **GitHub**: [@ваш-username](https://github.com/ваш-username)
-- **Email**: your.email@example.com
-- **LinkedIn**: [Ваше имя](https://linkedin.com/in/ваш-профиль)
+- **GitHub**: [@tkotmat](https://github.com/tkotmat)
+- **LinkedIn**: [Boris Glukhinsky](https://www.linkedin.com/in/boris-glukhinsky-aa7a06326/)
 
 ## 📄 Лицензия
 
 Этот репозиторий создан в образовательных целях. Все права защищены.
-
----
 
 ⭐ Если вам понравились мои проекты, поставьте звезду этому репозиторию!
